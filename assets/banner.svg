@@ -1,0 +1,20 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="465" viewBox="0 0 1200 465">
+  <rect width="1200" height="465" rx="12" fill="#29101C"/>
+  <path d="M870 0 H1200 V465 H645 Z" fill="#641C35"/>
+  <rect x="36" y="36" width="1128" height="393" fill="none" stroke="#B87589" stroke-width="2"/>
+
+  <text x="75" y="102" font-family="Arial,sans-serif" font-size="21" letter-spacing="6" fill="#D29AAB">AMANI / PROJECT SERIES / 01</text>
+
+  <text x="66" y="249" font-family="Arial,sans-serif" font-weight="bold" font-size="129" letter-spacing="18" fill="#FFF3F5">KIASE</text>
+
+  <text x="75" y="312" font-family="Georgia,serif" font-size="30" fill="#E9C6D3">Bridging Languages Through Technology</text>
+
+  <text x="75" y="375" font-family="Arial,sans-serif" font-size="21" letter-spacing="3" fill="#D29AAB">FINAL YEAR PROJECT / UUM / 2026</text>
+
+  <g transform="translate(936 144) scale(3)" fill="none" stroke="#E9C6D3" stroke-width="1.5">
+    <path d="M0 0 Q17 -5 30 5 V48 Q15 38 0 43 Z"/>
+    <path d="M30 5 Q45 -5 60 0 V43 Q45 38 30 48 Z"/>
+    <path d="M8 12 L22 16 M8 21 L22 25 M38 16 L52 12 M38 25 L52 21"/>
+  </g>
+</svg>
