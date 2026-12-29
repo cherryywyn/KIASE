@@ -15,16 +15,30 @@
 <table>
 <tr>
 <td align="center" width="33%">
-<h2>2</h2>
-Languages
+<h2>165</h2>
+<strong>Malay Proverbs</strong>
 </td>
 <td align="center" width="33%">
-<h2>3</h2>
-Target Year Levels
+<h2>64</h2>
+<strong>English Idioms</strong>
 </td>
 <td align="center" width="33%">
+<h2>229</h2>
+<strong>Learning Entries</strong>
+</td>
+</tr>
+<tr>
+<td align="center">
 <h2>66</h2>
-Educational Illustrations
+<strong>Educational Illustrations</strong>
+</td>
+<td align="center">
+<h2>2</h2>
+<strong>Languages</strong>
+</td>
+<td align="center">
+<h2>3</h2>
+<strong>Target Year Levels</strong>
 </td>
 </tr>
 </table>
@@ -121,6 +135,100 @@ English idioms are organised into practical themes to support contextual languag
 - Search and manage educational content.
 - Import structured data.
 - Export filtered records.
+
+---
+## System Interface Gallery
+
+Explore the actual KIASE interface through its student learning environment, interactive assessments and administrative features.
+
+### Student Learning Experience
+
+| Homepage | Malay Proverb Exploration |
+|:---:|:---:|
+| ![Homepage](./assets/screenshots/01-homepage.png.png) | ![Malay Proverbs](./assets/screenshots/02-malay-proverbs.png.png) |
+| Centralised learning interface and navigation. | Curriculum-based proverb exploration with search and filtering. |
+
+| Bilingual Learning | English Idioms |
+|:---:|:---:|
+| ![Bilingual Learning](./assets/screenshots/03-bilingual-learning.png.png) | ![English Idioms](./assets/screenshots/04-english-idioms.png.png) |
+| Bilingual equivalents, contextual meanings and illustrations. | Thematic English idioms for practical writing activities. |
+
+<details>
+<summary><strong>Interactive Learning & Assessment — View 3 screenshots</strong></summary>
+
+<br>
+
+### Interactive Quiz
+
+![Interactive Quiz](./assets/screenshots/05-interactive-quiz.png.png)
+
+Multiple-choice assessments supporting bilingual vocabulary reinforcement.
+
+### Quiz Results
+
+![Quiz Results](./assets/screenshots/06-quiz-results.png.png)
+
+Immediate performance feedback upon completing an assessment.
+
+### Sentence Construction Practice
+
+![Sentence Practice](./assets/screenshots/12-sentence-practice.png.png)
+
+Contextual language practice encouraging pupils to apply figurative expressions in sentences.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Administration & Database Management — View 4 screenshots</strong></summary>
+
+<br>
+
+### Administrator Authentication
+
+![Login Interface](./assets/screenshots/13-login-interface.png.png)
+
+Authentication interface for administrator access.
+
+### Administrative Dashboard
+
+![Admin Dashboard](./assets/screenshots/08-admin-dashboard.png.png)
+
+Centralised overview of educational content and database management functions.
+
+### Learning Content Management
+
+![Data Management](./assets/screenshots/09-data-management.png.png)
+
+Structured management of bilingual learning records, including content creation, modification and deletion.
+
+### Data Export
+
+![Data Export](./assets/screenshots/10-data-export.png.png)
+
+Export functionality supporting educational content management and data accessibility.
+
+</details>
+
+---
+
+<details>
+<summary><strong>Project Background & Developer Information — View screenshot</strong></summary>
+
+<br>
+
+![About KIASE](./assets/screenshots/07-about-project.png.png)
+
+Project background, developer information and academic context behind the development of KIASE.
+
+</details>
+
+---
+
+> All screenshots are taken from the KIASE website and demonstrate its implemented learning and administrative interfaces.
+
+[Explore the Live Website](https://kiase-edu.streamlit.app/)
 
 ---
 
